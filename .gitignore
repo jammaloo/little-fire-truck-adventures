@@ -1,0 +1,12 @@
+# Godot generated data
+.godot/
+*.translation
+
+# Export builds
+build/
+*.pck
+*.zip
+
+# Local screenshots / test output
+*.png
+!icon.svg
