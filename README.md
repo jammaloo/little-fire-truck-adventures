@@ -29,6 +29,26 @@ hardware, on integrated GPUs and on older machines, and it keeps a stable 60 FPS
 
 ## Running the game
 
+### From a fresh clone
+
+`.godot/` is gitignored, so a fresh clone needs one import pass before the game
+will run from the command line. Without it you will see errors like
+`Identifier "MeshFactory" not declared in the current scope` - Godot has not
+built its global script-class cache yet.
+
+```bash
+git clone git@github.com:jammaloo/little-fire-truck-adventures.git
+cd little-fire-truck-adventures
+
+godot --headless --path . --editor --quit   # one-time import / class cache
+godot --path .                              # play
+```
+
+On macOS with the app bundle, replace `godot` with
+`/Applications/Godot.app/Contents/MacOS/Godot`.
+
+Opening the project in the editor once does the same thing.
+
 ### From the editor
 
 ```bash
